@@ -81,9 +81,11 @@ If everything ran correctly, we should have a result of:
       "result": "success"
     }
 
+> This means that the graph was exported to Spark for processing. 
+
 #### Monitor Spark's log output
 
-This means that the graph was exported to Spark for processing. We can monitor the log output from Spark by returning to the terminal we used during setup from earlier. From that shell, run the following command:
+We can monitor the log output from Spark by returning to the terminal we used during setup from earlier. From that shell, run the following command:
 
     docker run  --env DOCKER_HOST=$DOCKER_HOST \
                 --env DOCKER_TLS_VERIFY=$DOCKER_TLS_VERIFY \
