@@ -100,7 +100,7 @@ Return back to the Neo4j browser and run the following command to calculate the 
 
     :GET /service/mazerunner/analysis/closeness_centrality/KNOWS
 
-If your log output from the terminal is visible, you'll see a flurry of activity from Spark as it calculates this new metric. Don't blink, you might miss it.
+> If your log output from the terminal is visible, you'll see a flurry of activity from Spark as it calculates this new metric. Don't blink, you might miss it.
 
 #### Querying the metrics from Neo4j
 
