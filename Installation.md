@@ -77,7 +77,9 @@ and press enter.
 
 If everything ran correctly, we should have a result of:
 
-    { "success": "true" }
+    {
+      "result": "success"
+    }
 
 #### Monitor Spark's log output
 
