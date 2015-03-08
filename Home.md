@@ -16,5 +16,5 @@ Get Docker:  [https://docs.docker.com/installation/](https://docs.docker.com/ins
 
 The following installation guides are available:
 
-* [Mac OSX](https://github.com/kbastani/spark-neo4j/wiki/Installation)
+* [Mac OSX](https://github.com/kbastani/spark-neo4j/wiki/Mac-OSX-Install-Guide)
 * [Linux](https://github.com/kbastani/spark-neo4j/wiki/Linux-Install-Guide)
