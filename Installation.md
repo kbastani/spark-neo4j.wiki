@@ -18,6 +18,7 @@ In your current shell, run the following command to download and launch the Spar
 
     docker run  --env DOCKER_HOST=$DOCKER_HOST \
                 --env DOCKER_TLS_VERIFY=$DOCKER_TLS_VERIFY \
+                --env DOCKER_CERT_PATH=/docker/cert \
                 -v $DOCKER_CERT_PATH:/docker/cert \
                 -ti kbastani/spark-neo4j up -d
 
@@ -29,6 +30,7 @@ After the Docker images are installed and configured, you will be able to access
 
     docker run  --env DOCKER_HOST=$DOCKER_HOST \
                 --env DOCKER_TLS_VERIFY=$DOCKER_TLS_VERIFY \
+                --env DOCKER_CERT_PATH=/docker/cert \
                 -v $DOCKER_CERT_PATH:/docker/cert \
                 -ti kbastani/spark-neo4j logs graphdb
 
@@ -89,6 +91,7 @@ We can monitor the log output from Spark by returning to the terminal we used du
 
     docker run  --env DOCKER_HOST=$DOCKER_HOST \
                 --env DOCKER_TLS_VERIFY=$DOCKER_TLS_VERIFY \
+                --env DOCKER_CERT_PATH=/docker/cert \
                 -v $DOCKER_CERT_PATH:/docker/cert \
                 -ti kbastani/spark-neo4j logs
 
