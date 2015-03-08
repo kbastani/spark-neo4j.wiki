@@ -6,7 +6,7 @@ First, make sure that you have [Docker installed](http://docs.docker.com/install
 
 Open a shell and run the following command to download and launch the Spark Neo4j cluster.
 
-    docker run  -v /var/run/docker.sock:/var/run/docker.sock \
+    sudo docker run  -v /var/run/docker.sock:/var/run/docker.sock \
                 -ti kbastani/spark-neo4j up -d
 
 > This command will pull down multiple docker images the first time you run it. Grab a beer or coffee. You'll soon be taking over the world with your new found graph processing skills.
@@ -15,7 +15,7 @@ Open a shell and run the following command to download and launch the Spark Neo4
 
 After the Docker images are installed and configured, you will be able to access the Neo4j browser. To know whether or not Neo4j has been started, you can stream the log output from your Spark Neo4j cluster by running this command in your current shell:
 
-    docker run  -v /var/run/docker.sock:/var/run/docker.sock \
+    sudo docker run  -v /var/run/docker.sock:/var/run/docker.sock \
                 -ti kbastani/spark-neo4j logs graphdb
 
 This command will stream the log output from Neo4j to your current shell. Confirm that Neo4j has started before continuing.
@@ -68,7 +68,7 @@ If everything ran correctly, we should have a result of:
 
 We can monitor the log output from Spark by returning to the terminal we used during setup from earlier. From that shell, run the following command:
 
-    docker run  -v /var/run/docker.sock:/var/run/docker.sock \
+    sudo docker run  -v /var/run/docker.sock:/var/run/docker.sock \
                 -ti kbastani/spark-neo4j logs
 
 ### Calculate Closeness Centrality
